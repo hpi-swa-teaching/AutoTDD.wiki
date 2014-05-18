@@ -18,5 +18,5 @@ Transcript show: body
 #### Solve SSL Error:
 Comment in WebClient-Core>>WebClient>>sslConnect the following line:
 ~~~
-stream verifyCert: self serverName.
+"stream verifyCert: self serverName."
 ~~~
