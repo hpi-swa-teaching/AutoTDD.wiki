@@ -5,6 +5,7 @@
 ~~~
 
 ##Sample Request
+~~~
 |response body|
 response := WebClient new httpGet: 'https://api.travis-ci.org/repos/SWTI2014/SWTI2014-Project-05/builds' do:[:req|
     req headerAt: 'User-Agent' put: 'Squeak'.
@@ -13,3 +14,4 @@ response := WebClient new httpGet: 'https://api.travis-ci.org/repos/SWTI2014/SWT
   ].
 body := response content.
 Transcript show: body
+~~~
