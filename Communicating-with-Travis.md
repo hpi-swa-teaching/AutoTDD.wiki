@@ -14,3 +14,9 @@ response := WebClient new httpGet: 'https://api.travis-ci.org/repos/SWTI2014/SWT
 body := response content.
 Transcript show: body
 ~~~
+
+#### Solve SSL Error:
+Comment in WebClient-Core>>WebClient>>sslConnect the following line:
+~~~
+stream verifyCert: self serverName.
+~~~
