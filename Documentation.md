@@ -9,7 +9,7 @@
 	5. [Logs](#logs)
 
 ##Required Packages
-~~~
+~~~Smalltalk
  MCHttpRepository
 	location: 'http://www.squeaksource.com/JSON'
 	user: ''
@@ -17,7 +17,7 @@
 ~~~
 
 ##JSON usage
-~~~
+~~~Smalltalk
 | json |
 json := Json readFrom: '{"hello":["world", "world!"]}' readStream.
 (json at: 'hello') = #('world' 'world!').
@@ -27,12 +27,12 @@ json := Json readFrom: '{"hello":["world", "world!"]}' readStream.
 ##API
 
 ###Repository Info
-~~~
+~~~Smalltalk
 TravisCIClient new
 	getJsonForRepository: 'SWTI2014/SWTI2014-Project-05';		"repository.slug"
 ~~~
 Sample JSON:
-~~~
+~~~json
 {
 	"repo":{
 		"id":2184014,
@@ -51,12 +51,12 @@ Sample JSON:
 ~~~
 
 ###Build History
-~~~
+~~~Smalltalk
 TravisCIClient new
 	getJsonForBuildsOfRepository: 'SWTI2014/SWTI2014-Project-05';		"repository.slug"
 ~~~
 Sample JSON:
-~~~
+~~~json
 {
 	"builds":[
 		{
@@ -168,12 +168,12 @@ Sample JSON:
 ~~~
 
 ###Build Info
-~~~
+~~~Smalltalk
 TravisCIClient new
 	getJsonForBuild: '25584007'.		"build.id"
 ~~~
 Sample JSON:
-~~~
+~~~json
 {
 	"build":{
 		"id":25584007,
@@ -296,12 +296,12 @@ Sample JSON:
 ~~~
 
 ###Job Info
-~~~
+~~~Smalltalk
 TravisCIClient new
 	getJsonForJob: '24717060'.		"job.id"
 ~~~
 Sample JSON:
-~~~
+~~~json
 {
 	"job":{
 		"id":24717060,
@@ -354,12 +354,12 @@ Sample JSON:
 ~~~
 
 ###Logs
-~~~
+~~~Smalltalk
 TravisCIClient new
 	getJsonForLog: '15830287'.		"log.id"
 ~~~
 Sample JSON:
-~~~
+~~~json
 {
 	"log":{
 		"id":15830287,
