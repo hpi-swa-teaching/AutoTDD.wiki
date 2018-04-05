@@ -1,4 +1,4 @@
-##Overview
+## Overview
 1. [Required Packages](#required-packages)
 2. [JSON usage](#json-usage)
 3. [API](#api)
@@ -8,7 +8,7 @@
 	4. [Job Info](#job-info)
 	5. [Logs](#logs)
 
-##Required Packages
+## Required Packages
 ~~~Smalltalk
  MCHttpRepository
 	location: 'http://www.squeaksource.com/JSON'
@@ -24,9 +24,9 @@ json := Json readFrom: '{"hello":["world", "world!"]}' readStream.
 (json at: 'hello') first = 'world'
 ~~~
 
-##API
+## API
 
-###Repository Info
+### Repository Info
 ~~~Smalltalk
 TravisCIClient new
 	getJsonForRepository: 'SWTI2014/SWTI2014-Project-05';		"repository.slug"
@@ -50,7 +50,7 @@ Sample JSON:
 }
 ~~~
 
-###Build History
+### Build History
 ~~~Smalltalk
 TravisCIClient new
 	getJsonForBuildsOfRepository: 'SWTI2014/SWTI2014-Project-05';		"repository.slug"
@@ -167,7 +167,7 @@ Sample JSON:
 }
 ~~~
 
-###Build Info
+### Build Info
 ~~~Smalltalk
 TravisCIClient new
 	getJsonForBuild: '25584007'.		"build.id"
@@ -295,7 +295,7 @@ Sample JSON:
 }
 ~~~
 
-###Job Info
+### Job Info
 ~~~Smalltalk
 TravisCIClient new
 	getJsonForJob: '24717060'.		"job.id"
@@ -353,7 +353,7 @@ Sample JSON:
 }
 ~~~
 
-###Logs
+### Logs
 ~~~Smalltalk
 TravisCIClient new
 	getJsonForLog: '15830287'.		"log.id"
