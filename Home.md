@@ -1,1 +1,1 @@
-Welcome to the SWTI2014-Project-05 wiki!
+Welcome to the AutoTDD wiki!
