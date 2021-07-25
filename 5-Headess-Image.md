@@ -1,5 +1,3 @@
-# Headless Image
-
 **This page contains some ideas on how the project can be further developed, so that it enables the user to run the local tests in a second Squeak Image for speed improvement.** This are just some of the ideas that we have had, it does not mean, that this is how the project **must be further developed.**
 
 ## Current state of the project and current idea
