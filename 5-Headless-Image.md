@@ -1,4 +1,4 @@
-This page contains some ideas on how the project can be further developed, in particular enabling the user to run their local tests in a second Squeak image for speed improvements (i.e Parallelization). The main idea we had is based on a principle similar to the [Language Server Protocol (LSP)](https://microsoft.github.io/language-server-protocol/).
+This page contains some ideas on how the project can be further developed, in particular enabling the user to run their local tests in a second Squeak image for speed improvements (i.e. Parallelization). The main idea we had is based on a principle similar to the [Language Server Protocol (LSP)](https://microsoft.github.io/language-server-protocol/).
 
 ## How it works (in theory)
 
@@ -19,7 +19,7 @@ In order to try this out, run `ATDDTestingImage start` in a workspace.
 The `ATDDTestingImage` does not work on Windows due to the following 2 problems:
 
 - Due to a bug in the [Squeak VM](https://wiki.squeak.org/squeak/1447) the second image won't start headlessly, even though it theoretically should
-- Windows has strict policies on locking working files, which will cause a permission issue when opening the second image. This can be solved by opening another image i.e making a second image dedicated to running the `ATDDTestingImage`
+- Windows has strict policies on locking working files, which will cause a permission issue when opening the second image. This can be solved by opening another image i.e. making a second image dedicated to running the `ATDDTestingImage`
 
 <kbd>Linux</kbd>
 
